@@ -1,0 +1,2 @@
+1. Öffnen Sie in diesem Unterordner die Konsole über Rechtsklick > In Terminal öffnen
+2. Starten Sie das Skript in diesem Ordner: py mysteriöser_check.py
